@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Administration — tardc</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <div id="login" class="login">
+        <form id="login-form" class="box">
+            <h1>🌿 Terre Vive</h1>
+            <p>Espace d'administration</p>
+            <input type="password" id="pass" placeholder="Mot de passe" required autofocus>
+            <button class="btn" type="submit">Se connecter</button>
+            <small id="login-err"></small>
+        </form>
+    </div>
+
+    <div id="app" class="app" hidden>
+        <aside>
+            <div class="brand">🌿 terre vive <span>admin</span></div>
+            <nav id="menu"></nav>
+            <a id="site-link" href="index.html" target="_blank">↗ Voir le site</a>
+            <button id="logout" class="ghost">Déconnexion</button>
+        </aside>
+        <main id="view"></main>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <script src="admin.js"></script>
+</body>
+
+</html>
